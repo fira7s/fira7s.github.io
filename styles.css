@@ -330,27 +330,22 @@ h3 {
 }
 
 .award-title {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.55rem;
   margin: 0;
   font-size: 0.98rem;
   font-weight: 600;
-  line-height: 1;
+  line-height: 1.45;
 }
 
 .award-title .award-label {
   color: var(--ink);
-  line-height: 1.25;
 }
 
 .award-title .venue-badge {
-  display: inline-flex;
-  align-items: center;
-  height: 1.35em;
-  padding: 0 0.45rem;
-  line-height: 1;
+  display: inline-block;
+  vertical-align: 0.15em;
+  margin-left: 0.45rem;
+  padding: 0.18em 0.5em;
+  line-height: 1.15;
 }
 
 .courses .code {
