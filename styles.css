@@ -270,6 +270,7 @@ h3 {
 /* News + courses share the date-column rhythm */
 
 .news,
+.awards,
 .courses {
   list-style: none;
   margin: 0;
@@ -277,6 +278,7 @@ h3 {
 }
 
 .news li,
+.awards li,
 .courses li {
   display: grid;
   grid-template-columns: 6rem minmax(0, 1fr);
@@ -286,6 +288,7 @@ h3 {
 }
 
 .news li:first-child,
+.awards li:first-child,
 .courses li:first-child {
   border-top: 0;
 }
@@ -315,6 +318,7 @@ h3 {
   font-style: normal;
 }
 
+.awards li,
 .courses li {
   padding: 0.65rem 0;
 }
@@ -323,6 +327,30 @@ h3 {
   margin: 0 0 0.15rem;
   font-size: 0.98rem;
   font-weight: 600;
+}
+
+.award-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.award-title .award-label {
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.award-title .venue-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 1.35em;
+  padding: 0 0.45rem;
+  line-height: 1;
 }
 
 .courses .code {
@@ -502,6 +530,7 @@ h3 {
   }
 
   .news li,
+  .awards li,
   .courses li {
     grid-template-columns: 1fr;
     gap: 0.1rem;
